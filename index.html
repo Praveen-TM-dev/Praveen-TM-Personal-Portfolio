@@ -6,13 +6,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Praveen TM | .NET Software Engineer Portfolio</title>
     <meta name="description"
-        content="Praveen TM is a Software Engineer with 9.5 years of experience in .NET web applications, passionate about building scalable solutions.">
+        content="Praveen TM is a Software Engineer with 10+ years of experience in .NET web applications, passionate about building scalable solutions.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@600;700&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="/style.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
 </head>
 
 <body>
@@ -43,17 +45,17 @@
                 <h2 class="reveal">Hello, I'm</h2>
                 <h1 class="reveal">Praveen TM</h1>
                 <h3 class="reveal">Senior .NET Software Engineer</h3>
-                <p class="reveal">With over 9.5 years of experience in building scalable, innovative solutions. I'm a
+                <p class="reveal">With over 10 years of experience in building scalable, innovative solutions. I'm a
                     passionate self-taught developer dedicated to excellence in the .NET ecosystem.</p>
                 <div class="hero-actions reveal">
                     <a href="#contact" class="btn btn-primary">Let's Talk</a>
-                    <a href="/assets/Praveen_TM_Resume.pdf" class="btn btn-secondary" download>Download CV</a>
+                    <button id="view-resume" class="btn btn-primary">View Resume</button>
                 </div>
             </div>
             <div class="hero-image-container reveal">
                 <div class="glass-card hero-stats">
                     <div class="stat-item">
-                        <span class="stat-number">9.5+</span>
+                        <span class="stat-number">10+</span>
                         <span class="stat-label">Years of Experience</span>
                     </div>
                 </div>
@@ -61,42 +63,59 @@
         </section>
 
         <section id="skills" class="skills-section">
-            <h2 class="section-title reveal">Technical Arsenal</h2>
+            <h2 class="section-title reveal">Skills</h2>
             <div class="skills-grid">
                 <div class="glass-card skill-category reveal">
                     <h3>Backend Architecture</h3>
                     <ul class="skill-list">
-                        <li>ASP.NET Core</li>
-                        <li>MVC.NET / ASP.NET</li>
-                        <li>C# / LINQ</li>
-                        <li>.NET Framework Familiarity</li>
+                        <li><span class="skill-icon"><i data-lucide="globe"></i></span> ASP.NET Core</li>
+                        <li><span class="skill-icon"><i data-lucide="layers"></i></span> MVC.NET / ASP.NET
+                        </li>
+                        <li><span class="skill-icon"><i data-lucide="code-2"></i></span> C# / LINQ</li>
+                        <li><span class="skill-icon"><i data-lucide="shield-check"></i></span> .NET
+                            Framework
+                            Familiarity</li>
                     </ul>
                 </div>
                 <div class="glass-card skill-category reveal">
                     <h3>Modern Frontend</h3>
                     <ul class="skill-list">
-                        <li>React TypeScript</li>
-                        <li>JavaScript / jQuery / AJAX</li>
-                        <li>HTML / Bootstrap</li>
-                        <li>Telerik & Kendo UI / DevExpress</li>
+                        <li><span class="skill-icon"><i data-lucide="atom"></i></span> React TypeScript
+                        </li>
+                        <li><span class="skill-icon"><i data-lucide="file-json-2"></i></span> JavaScript /
+                            jQuery / AJAX
+                        </li>
+                        <li><span class="skill-icon"><i data-lucide="layout"></i></span> HTML / Bootstrap
+                        </li>
+                        <li><span class="skill-icon"><i data-lucide="boxes"></i></span> Telerik & Kendo UI
+                            / DevExpress
+                        </li>
                     </ul>
                 </div>
                 <div class="glass-card skill-category reveal">
                     <h3>Enterprise Data & Ops</h3>
                     <ul class="skill-list">
-                        <li>SQL Server / Sybase</li>
-                        <li>PowerShell</li>
-                        <li>Git Version Control</li>
-                        <li>Agile Methodology</li>
+                        <li><span class="skill-icon"><i data-lucide="database"></i></span> SQL Server / Sybase
+                        </li>
+                        <li><span class="skill-icon"><i data-lucide="terminal"></i></span> PowerShell</li>
+                        <li><span class="skill-icon"><i data-lucide="git-branch"></i></span> Git Version
+                            Control</li>
+                        <li><span class="skill-icon"><i data-lucide="refresh-cw"></i></span> Agile Methodology
+                        </li>
                     </ul>
                 </div>
                 <!-- AI Section -->
                 <div class="glass-card skill-category ai-highlight reveal">
                     <h3>AI Augmented Engineering</h3>
                     <ul class="skill-list">
-                        <li>Antigravity AI Optimization</li>
-                        <li>Gemini Advanced Workflows</li>
-                        <li>ChatGPT Prompt Engineering</li>
+                        <li><span class="skill-icon"><i data-lucide="scale"></i></span> Antigravity AI
+                            Optimization</li>
+                        <li><span class="skill-icon"><i data-lucide="sparkles"></i></span> Gemini Advanced
+                            Workflows
+                        </li>
+                        <li><span class="skill-icon"><i data-lucide="message-square-plus"></i></span> ChatGPT
+                            Prompt
+                            Engineering</li>
                     </ul>
                 </div>
             </div>
@@ -106,8 +125,8 @@
             <h2 class="section-title reveal">About Me</h2>
             <div class="about-grid">
                 <div class="glass-card about-content reveal">
-                    <h3>9.5 Years of Crafting Robust Applications</h3>
-                    <p>I am a dedicated **Software Engineer** with nearly a decade of experience in the analysis,
+                    <h3>Over a Decade of Crafting Robust Applications</h3>
+                    <p>I am a dedicated **Software Engineer** with over 10 years of experience in the analysis,
                         design, and maintenance of **.NET web applications**. My journey as a **self-taught developer**
                         is fueled by a genuine passion for technology and a commitment to delivering innovative
                         solutions.</p>
@@ -124,7 +143,7 @@
                             <span>Large Enterprises</span>
                         </div>
                         <div class="milestone">
-                            <strong>9.5 yrs</strong>
+                            <strong>10+ yrs</strong>
                             <span>Problem Solving</span>
                         </div>
                     </div>
@@ -133,7 +152,7 @@
         </section>
 
         <section id="projects" class="projects-section">
-            <h2 class="section-title reveal">Featured Engineering</h2>
+            <h2 class="section-title reveal">Projects</h2>
             <div class="projects-grid">
                 <!-- Row 1: Heavy Industrial systems -->
                 <div class="glass-card project-card reveal">
@@ -306,7 +325,7 @@
             <div class="service-item reveal">
                 <div class="service-icon">🛠️</div>
                 <h3>Legacy Modernization</h3>
-                <p>Transitioning outdated systems to modern, scalable tech stacks without data loss. 9.5 years
+                <p>Transitioning outdated systems to modern, scalable tech stacks without data loss. 10+ years
                     experience in maintenance.</p>
             </div>
             <div class="service-item reveal">
@@ -347,15 +366,17 @@
                 </div>
 
                 <div class="glass-card contact-form reveal">
-                    <form id="contact-form">
+                    <form id="contact-form"
+                        action="https://docs.google.com/forms/u/0/d/e/1FAIpQLSdusSzlGiodEiOa5Y-TKHALi0KHKpKvOkLc2-bJGpTg1XCckQ/formResponse"
+                        method="POST">
                         <div class="form-group">
-                            <input type="text" placeholder="Name" required>
+                            <input type="text" name="entry.262731357" placeholder="Name" required>
                         </div>
                         <div class="form-group">
-                            <input type="email" placeholder="Email" required>
+                            <input type="email" name="entry.963994332" placeholder="Email" required>
                         </div>
                         <div class="form-group">
-                            <textarea placeholder="Message" rows="5" required></textarea>
+                            <textarea name="entry.632684494" placeholder="Message" rows="5" required></textarea>
                         </div>
                         <button type="submit" class="btn btn-primary">Send Message</button>
                     </form>
@@ -367,13 +388,43 @@
     <footer class="glass-footer">
         <div class="footer-content">
             <div class="footer-logo">PTM<span>.</span></div>
-            <p>© 2026 Praveen TM. Senior .NET Software Engineer.</p>
+            <p>© 2026 Praveen TM. Senior .NET Software Engineer | 10+ Years Excellence.</p>
             <div class="social-links">
                 <a href="https://in.linkedin.com/in/praveen-tm-945790117" target="_blank">LinkedIn</a>
                 <a href="https://github.com/Praveentm" target="_blank">GitHub</a>
             </div>
         </div>
     </footer>
+
+    <!-- Confirmation Popup -->
+    <div id="confirmation-popup" class="popup-overlay">
+        <div class="glass-card popup-content">
+            <div class="popup-icon">✅</div>
+            <h3>Message Sent!</h3>
+            <p>Thank you for reaching out. I'll get back to you as soon as possible.</p>
+            <button id="close-popup" class="btn btn-primary">Close</button>
+        </div>
+    </div>
+
+    <!-- Resume Popup -->
+    <div id="resume-popup" class="popup-overlay">
+        <div class="glass-card resume-content">
+            <div class="resume-header">
+                <h3>Resume Viewer</h3>
+                <div class="resume-actions">
+                    <a href="assets/Praveen_TM_CV.pdf" class="btn btn-primary btn-sm" download="Praveen_TM_Resume.pdf">
+                        <i data-lucide="download"></i> Download
+                    </a>
+                    <button id="close-resume" class="btn btn-icon">
+                        <i data-lucide="x"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="resume-body">
+                <iframe src="assets/Praveen_TM_CV.pdf" frameborder="0"></iframe>
+            </div>
+        </div>
+    </div>
 
     <script type="module" src="/main.js"></script>
 </body>

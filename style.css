@@ -320,6 +320,7 @@ nav ul li a:hover {
     transform: translateY(-2px);
 }
 
+
 .hero-stats {
     text-align: center;
 }
@@ -375,34 +376,69 @@ section {
 
 .skill-list li {
     position: relative;
-    padding-left: 1.25rem;
+    padding-left: 0.25rem;
     margin-bottom: 0.75rem;
     color: var(--text-muted);
     font-size: 0.95rem;
     transition: var(--transition);
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
 }
 
-.skill-list li::before {
-    content: '';
-    position: absolute;
-    left: 0;
-    top: 50%;
-    transform: translateY(-50%);
-    width: 6px;
-    height: 6px;
-    background: var(--primary);
-    rotate: 45deg;
-    opacity: 0.5;
+.skill-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 1.5rem;
+    color: var(--primary);
+    /* Default */
+}
+
+.skill-icon svg {
+    width: 18px;
+    height: 18px;
+    stroke-width: 2.5px;
+    filter: drop-shadow(0 0 5px var(--primary-glow));
+}
+
+/* Category Specific Icon Colors */
+.icon-backend {
+    color: #818cf8;
+}
+
+.icon-frontend {
+    color: #38bdf8;
+}
+
+.icon-ops {
+    color: #34d399;
+}
+
+.icon-ai {
+    color: #fbbf24;
+}
+
+/* Category Specific Glows */
+.icon-backend svg {
+    filter: drop-shadow(0 0 5px rgba(129, 140, 248, 0.4));
+}
+
+.icon-frontend svg {
+    filter: drop-shadow(0 0 5px rgba(56, 189, 248, 0.4));
+}
+
+.icon-ops svg {
+    filter: drop-shadow(0 0 5px rgba(52, 211, 153, 0.4));
+}
+
+.icon-ai svg {
+    filter: drop-shadow(0 0 5px rgba(251, 191, 36, 0.4));
 }
 
 .skill-list li:hover {
     color: #fff;
     transform: translateX(5px);
-}
-
-.skill-list li:hover::before {
-    opacity: 1;
-    box-shadow: 0 0 10px var(--primary);
 }
 
 .ai-highlight {
@@ -744,5 +780,142 @@ textarea:focus {
 
     .hero-image-container {
         margin-top: 3rem;
+    }
+}
+
+/* Confirmation Popup Styling */
+.popup-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(3, 7, 18, 0.8);
+    backdrop-filter: blur(8px);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.popup-overlay.active {
+    display: flex;
+    opacity: 1;
+}
+
+.popup-content {
+    max-width: 400px;
+    width: 90%;
+    text-align: center;
+    padding: 3rem;
+    transform: translateY(20px);
+    transition: transform 0.4s ease;
+}
+
+.popup-overlay.active .popup-content {
+    transform: translateY(0);
+}
+
+.popup-icon {
+    font-size: 3.5rem;
+    margin-bottom: 1.5rem;
+    filter: drop-shadow(0 0 15px var(--primary));
+}
+
+.popup-content h3 {
+    font-size: 1.75rem;
+    margin-bottom: 1rem;
+    color: #fff;
+}
+
+.popup-content p {
+    color: var(--text-muted);
+    margin-bottom: 2rem;
+}
+
+#close-popup {
+    width: 100%;
+}
+
+/* Resume Popup */
+.resume-content {
+    width: 90%;
+    max-width: 1000px;
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.resume-header {
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(3, 7, 18, 0.4);
+}
+
+.resume-header h3 {
+    margin: 0;
+    font-family: 'Outfit', sans-serif;
+}
+
+.resume-actions {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.resume-body {
+    flex: 1;
+    width: 100%;
+    background: #fff;
+}
+
+.resume-body iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.btn-sm {
+    padding: 0.5rem 1rem;
+    font-size: 0.85rem;
+}
+
+.btn-icon {
+    background: none;
+    border: none;
+    color: var(--text-muted);
+    cursor: pointer;
+    transition: var(--transition);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-icon:hover {
+    color: #fff;
+    transform: scale(1.1);
+}
+
+/* Modal Responsive */
+@media (max-width: 768px) {
+    .resume-content {
+        width: 95%;
+        height: 80vh;
+    }
+
+    .resume-header {
+        padding: 1rem;
+    }
+
+    .resume-header h3 {
+        font-size: 1.1rem;
     }
 }

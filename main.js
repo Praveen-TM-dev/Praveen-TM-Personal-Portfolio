@@ -74,4 +74,93 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
     });
+
+    // Contact Form Submission & Confirmation
+    const contactForm = document.getElementById('contact-form');
+    const confirmationPopup = document.getElementById('confirmation-popup');
+    const closePopupBtn = document.getElementById('close-popup');
+
+    if (contactForm) {
+        contactForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            const formData = new FormData(contactForm);
+            const action = contactForm.getAttribute('action');
+
+            // Show loading state on button (optional but better UX)
+            const submitBtn = contactForm.querySelector('button[type="submit"]');
+            const originalBtnText = submitBtn.innerText;
+            submitBtn.innerText = 'Sending...';
+            submitBtn.disabled = true;
+
+            try {
+                // Using mode: 'no-cors' for Google Form submission
+                await fetch(action, {
+                    method: 'POST',
+                    body: formData,
+                    mode: 'no-cors'
+                });
+
+                // Clear form fields
+                contactForm.reset();
+
+                // Show confirmation popup
+                confirmationPopup.classList.add('active');
+                document.body.style.overflow = 'hidden'; // Prevent scroll
+
+            } catch (error) {
+                console.error('Submission error:', error);
+                alert('There was an error sending your message. Please try again later.');
+            } finally {
+                submitBtn.innerText = originalBtnText;
+                submitBtn.disabled = false;
+            }
+        });
+    }
+
+    if (closePopupBtn && confirmationPopup) {
+        closePopupBtn.addEventListener('click', () => {
+            confirmationPopup.classList.remove('active');
+            document.body.style.overflow = 'auto'; // Restore scroll
+        });
+
+        // Close on clicking overlay
+        confirmationPopup.addEventListener('click', (e) => {
+            if (e.target === confirmationPopup) {
+                confirmationPopup.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            }
+        });
+    }
+
+    // Resume Popup Logic
+    const viewResumeBtn = document.getElementById('view-resume');
+    const resumePopup = document.getElementById('resume-popup');
+    const closeResumeBtn = document.getElementById('close-resume');
+
+    if (viewResumeBtn && resumePopup) {
+        viewResumeBtn.addEventListener('click', () => {
+            resumePopup.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        });
+
+        if (closeResumeBtn) {
+            closeResumeBtn.addEventListener('click', () => {
+                resumePopup.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            });
+        }
+
+        resumePopup.addEventListener('click', (e) => {
+            if (e.target === resumePopup) {
+                resumePopup.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            }
+        });
+    }
+
+    // Initialize Lucide Icons
+    if (window.lucide) {
+        lucide.createIcons();
+    }
 });
